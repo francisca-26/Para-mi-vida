@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Para Mi Niño Hermoso 💕</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body, html {
+            width: 100%;
+            height: 100%;
+            background-color: #fce4ec; 
+            font-family: Georgia, 'Times New Roman', serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #5c4048; 
+            overflow: hidden;
+        }
+
+        .contenedor {
+            width: 90%;
+            max-width: 500px;
+            max-height: 85vh; /* Evita que el contenido se salga del alto del teléfono */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: normal;
+            letter-spacing: 1.5px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            color: #5c4048;
+            flex-shrink: 0;
+        }
+
+        .corazon {
+            color: #ff3366;
+            font-size: 1.1em;
+            display: inline-block;
+            margin-left: 5px;
+        }
+
+        /* CAJA CON DESLIZAMIENTO PARA EL TEXTO LARGO */
+        .caja-texto {
+            max-height: 55vh;
+            overflow-y: auto; /* Permite deslizar hacia abajo */
+            padding: 0 10px;
+            scrollbar-width: thin;
+            scrollbar-color: #f48fb1 transparent;
+        }
+
+        .caja-texto::-webkit-scrollbar {
+            width: 5px;
+        }
+
+        .caja-texto::-webkit-scrollbar-thumb {
+            background-color: #f48fb1;
+            border-radius: 10px;
+        }
+
+        p {
+            font-size: 1.2rem;
+            line-height: 1.7;
+            text-align: center;
+            color: #5c4048;
+        }
+
+        button {
+            background-color: #f48fb1; 
+            color: #ffffff;
+            border: none;
+            padding: 14px 38px;
+            font-size: 1.15rem;
+            font-weight: bold;
+            font-family: inherit;
+            border-radius: 40px; 
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(244, 143, 177, 0.5); 
+            transition: all 0.2s ease;
+            outline: none;
+        }
+
+        button:hover {
+            background-color: #f06292;
+            transform: translateY(-2px);
+        }
+
+        button:active {
+            transform: translateY(1px);
+        }
+
+        .oculto {
+            display: none !important;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor">
+        
+        <!-- PÁGINA 1: INICIO -->
+        <div id="pantalla1">
+            <h1>💕PARA MI NIÑO HERMOSO💕 <span class="corazon">💕</span></h1>
+            <button onclick="mostrarMensaje()">Toca Aquí Larva</button>
+        </div>
+
+        <!-- PÁGINA 2: MENSAJE CON DESLIZADOR -->
+        <div id="pantalla2" class="oculto">
+            <h1>PARA MI NIÑO HERMOSO <span class="corazon">💕</span></h1>
+            
+            <div class="caja-texto">
+                <p>
+                    Bueno mi amor a lo mejor nose tejer pero si se programar jsjsj para eso estamos 😂💕, queria decirte que soy la mujer mas feliz del mundo estando a tu lado y espero que tu tmabien estes feliz a mi lado te adoro pesadito mio. Quiero que sepas que estoy muy orgullosa de ti 💕y siempre lo estare, siempre estare en cualquier momento para ti estemos o no estemos juntos peroooo, tu eres mio asi que siempre estaremos juntos jsjsj, te amo mucho mi feo y 💕espero que esto apesar de ser sencillo te guste mucho te adoroy nunca lo dudes siempre seras tu y tu nadie más.💕Tenemos que cumplir muchos sueños más como casarnos, tener nuestra casita, vivir hasta viejitos y lo mas importante formar una familia junto a nuestra feita, Te adoramos mi amor.💕💕 <span class="corazon">💕</span>
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function mostrarMensaje() {
+            document.getElementById('pantalla1').classList.add('oculto');
+            document.getElementById('pantalla2').classList.remove('oculto');
+        }
+    </script>
+
+</body>
+</html>
